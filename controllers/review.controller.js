@@ -62,7 +62,7 @@ export const addReview = async (req, res) => {
       role: role ? role.trim() : "Verified Collector",
       rating: numRating,
       comment: comment.trim(),
-      artworkTitle: artworkTitle ? artworkTitle.trim() : "Bundeli Kalavrat Commission",
+      artworkTitle: artworkTitle ? artworkTitle.trim() : "Bundelikalavritt Commission",
       image: imageUrl,
       imagePublicId,
       verified: verified !== undefined ? Boolean(verified) : true,

@@ -32,7 +32,7 @@ const reviewSchema = new mongoose.Schema(
     artworkTitle: {
       type: String,
       trim: true,
-      default: "Bundeli Kalavrat Commission",
+      default: "Bundelikalavritt Commission",
     },
     image: {
       type: String,

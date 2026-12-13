@@ -22,7 +22,7 @@ const newsSchema = new mongoose.Schema(
     outlet: {
       type: String,
       trim: true,
-      default: "Bundeli Kalavrat Press",
+      default: "Bundelikalavritt Press",
     },
     date: {
       type: String,

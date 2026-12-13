@@ -17,12 +17,22 @@ cloudinary.config({
  */
 export const uploadBufferToCloudinary = (buffer, folder = "bundeli-kalavrat", options = {}) => {
   return new Promise((resolve, reject) => {
+    const isVideo = options.resource_type === "video";
+    const uploadOptions = {
+      folder,
+      resource_type: "auto",
+      ...(!isVideo && !options.transformation
+        ? {
+            transformation: [
+              { width: 2400, height: 2400, crop: "limit", quality: "auto:good" },
+            ],
+          }
+        : {}),
+      ...options,
+    };
+
     const uploadStream = cloudinary.uploader.upload_stream(
-      {
-        folder,
-        resource_type: "auto",
-        ...options,
-      },
+      uploadOptions,
       (error, result) => {
         if (error) {
           console.error("Cloudinary upload error:", error);

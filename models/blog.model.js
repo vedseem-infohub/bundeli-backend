@@ -37,7 +37,7 @@ const blogSchema = new mongoose.Schema(
     author: {
       type: String,
       trim: true,
-      default: "Bundeli Kalavrat Curatorial Guild",
+      default: "Bundelikalavritt Curatorial Guild",
     },
     authorRole: {
       type: String,
