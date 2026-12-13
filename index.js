@@ -68,7 +68,7 @@ app.use(cookieParser());
 app.get("/api/health", (req, res) => {
   res.status(200).json({
     status: "ok",
-    message: "Bundeli Kalavrat API is active.",
+    message: "Bundelikalavritt API is active.",
     endpoints: {
       auth: "/api/auth",
       user: "/api/user",
@@ -118,7 +118,7 @@ app.listen(port, async () => {
   await connectDb();
   await seedDefaultAdmin();
   await seedDatabase();
-  console.log(`Bundeli Kalavrat backend active on port ${port}`);
+  console.log(`Bundelikalavritt backend active on port ${port}`);
 });
 
 export default app;

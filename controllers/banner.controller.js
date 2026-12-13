@@ -48,7 +48,7 @@ export const addBanner = async (req, res) => {
       subtitle: req.body.subtitle || "",
       image: imageUrl,
       imagePublicId,
-      alt: req.body.alt || req.body.title || "Bundeli Kalavrat Hero Banner",
+      alt: req.body.alt || req.body.title || "Bundelikalavritt Hero Banner",
       link: req.body.link || "",
       order: req.body.order !== undefined ? Number(req.body.order) : 0,
       isActive: req.body.isActive !== undefined ? Boolean(req.body.isActive) : true,

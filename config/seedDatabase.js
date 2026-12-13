@@ -16,11 +16,11 @@ export const seedDatabase = async () => {
       console.log("Seeding default Hero Banners...");
       await Banner.create([
         {
-          title: "Bundeli Kalavrat Cultural Art Poster",
+          title: "Bundelikalavritt Cultural Art Poster",
           subtitle: "17th Century Frescoes & Royal Miniatures",
           image:
             "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=2400&q=95",
-          alt: "Bundeli Kalavrat Cultural Art Poster",
+          alt: "Bundelikalavritt Cultural Art Poster",
           order: 1,
           isActive: true,
         },
@@ -469,7 +469,7 @@ export const seedDatabase = async () => {
       console.log("Seeding default News & Press Dispatches...");
       await News.create([
         {
-          title: "Bundeli Kalavrat Showcases 17th-Century Orchha Fresco Revivals at India Art Fair 2026",
+          title: "Bundelikalavritt Showcases 17th-Century Orchha Fresco Revivals at India Art Fair 2026",
           slug: "india-art-fair-2026-showcase",
           badge: "EXHIBITION & ART FAIR",
           outlet: "India Art Fair • New Delhi",

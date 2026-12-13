@@ -448,7 +448,7 @@ export const getPublicAtelierContact = async (req, res) => {
       return res.status(200).json({
         success: true,
         data: {
-          name: "Bundeli Kalavrat Atelier",
+          name: "Bundelikalavritt Atelier",
           atelierTitle: "Bundeli Royal Atelier Master & Senior Conservator",
           email: "curator@bundelikalavrat.com",
           phone: "+91 7686 288 411",
@@ -487,7 +487,7 @@ export const getPublicAtelierContact = async (req, res) => {
     return res.status(200).json({
       success: true,
       data: {
-        name: admin.name || "Bundeli Kalavrat Atelier",
+        name: admin.name || "Bundelikalavritt Atelier",
         atelierTitle:
           admin.atelierTitle || "Bundeli Royal Atelier Master & Senior Conservator",
         email: admin.email || "curator@bundelikalavrat.com",

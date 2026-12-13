@@ -107,7 +107,7 @@ export const addNews = async (req, res) => {
       title: title.trim(),
       slug,
       badge: badge || (videoUrl ? "VIDEO DISPATCH" : "PRESS & DISPATCH"),
-      outlet: outlet || "Bundeli Kalavrat Press",
+      outlet: outlet || "Bundelikalavritt Press",
       date:
         date ||
         new Date().toLocaleDateString("en-US", {

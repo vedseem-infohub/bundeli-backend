@@ -122,7 +122,7 @@ export const addBlog = async (req, res) => {
           year: "numeric",
         }),
       readTime: readTime || "6 min read",
-      author: author || "Bundeli Kalavrat Curatorial Guild",
+      author: author || "Bundelikalavritt Curatorial Guild",
       authorRole: authorRole || "Senior Curator & Art Historian",
       coverImage: coverImageUrl,
       coverImagePublicId,

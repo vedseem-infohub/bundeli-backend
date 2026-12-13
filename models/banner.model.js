@@ -23,7 +23,7 @@ const bannerSchema = new mongoose.Schema(
     alt: {
       type: String,
       trim: true,
-      default: "Bundeli Kalavrat Hero Banner",
+      default: "Bundelikalavritt Hero Banner",
     },
     link: {
       type: String,
